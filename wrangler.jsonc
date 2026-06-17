@@ -1,0 +1,19 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "workers-sso-auto-login",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-05-19",
+	"compatibility_flags": ["nodejs_compat"],
+	"observability": {
+		"enabled": true,
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "workers-sso-auto-login-d1",
+			"database_id": "25227a9b-f948-42d1-ae0e-0856057e08ea",
+		},
+	],
+	"vars": { "ADMIN_HOSTNAME": "sso.20033999.xyz" },
+	"workers_dev": false,
+}
